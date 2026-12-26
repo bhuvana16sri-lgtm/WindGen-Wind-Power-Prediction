@@ -2,3 +2,5 @@ streamlit==1.37.1
 pandas
 plotly
 joblib
+tensorflow-cpu==2.16.2
+scikit-learn==1.5.1
